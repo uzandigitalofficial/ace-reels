@@ -1,0 +1,63 @@
+name: production-render
+# Stoep Reels: renders a client's reels from production/clients/<client>/. Manual only (workflow_dispatch).
+# Never posts anywhere and never touches the daily Stolen Valour reel. Output = Actions artifact (kept 14 days).
+on:
+  workflow_dispatch:
+    inputs:
+      client:
+        description: 'Client folder name under production/clients/ (e.g. sample-crumb-kettle)'
+        required: true
+      only:
+        description: 'Comma separated reel ids to render (blank = all in the spec)'
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: production-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-v1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: reel/package-lock.json
+      - name: Install
+        run: |
+          (cd reel && npm ci --no-audit --no-fund && npx remotion browser ensure)
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg >/dev/null
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          grep -vi chatterbox requirements.txt | grep -vi playwright > req-production.txt
+          pip install -q -r req-production.txt
+      - name: Render reels (no posting)
+        env:
+          CLIENT: ${{ github.event.inputs.client }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          test -f "production/clients/$CLIENT/brief.json"
+          python production/make_client_reels.py --brief "production/clients/$CLIENT/brief.json" --render ${ONLY:+--only "$ONLY"}
+      - name: Small web copies (under 10 MB each)
+        env:
+          CLIENT: ${{ github.event.inputs.client }}
+        run: |
+          mkdir -p "production/clients/$CLIENT/out/web"
+          for f in production/clients/$CLIENT/out/*.mp4; do
+            ffmpeg -v error -y -i "$f" -vf scale=540:-2 -c:v libx264 -crf 28 -preset slow -c:a aac -b:a 96k -movflags +faststart "production/clients/$CLIENT/out/web/$(basename "$f")"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.event.inputs.client }}
+          path: production/clients/${{ github.event.inputs.client }}/out/
+          retention-days: 14
