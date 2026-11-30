@@ -1,0 +1,23 @@
+{
+  "business": "Client Business Name",
+  "slug": "client-slug",
+  "industry": "bakery",
+  "city": "Johannesburg",
+  "offer": "starter",
+  "colors": { "primary": "#14213D", "accent": "#C4622D", "paper": "#F2EBDD", "soft": "#3A4A6B" },
+  "logo": "assets/logo.png",
+  "photos": ["assets/photo1.jpg", "assets/photo2.jpg"],
+  "contact": { "whatsapp": "082 000 0000", "instagram": "@clienthandle", "area": "Sandton" },
+  "cta_word": "Hi, I saw your reel",
+  "cta_show": "Message us today",
+  "tagline": "One closing line the client approves",
+  "facts": ["Fact one the client confirmed", "Fact two", "Fact three"],
+  "hashtags": ["#clienthashtag"],
+  "rights": { "client_owns_or_licenses_photos": false, "client_confirms_facts": false },
+  "topics": [
+    { "title": "Topic one", "points": ["Short point one", "Short point two", "Short point three"] },
+    { "title": "Topic two", "points": ["Short point one", "Short point two", "Short point three"] },
+    { "title": "Topic three", "points": ["Short point one", "Short point two", "Short point three"] },
+    { "title": "Topic four", "points": ["Short point one", "Short point two", "Short point three"] }
+  ]
+}
