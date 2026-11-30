@@ -132,7 +132,7 @@ const Chrome: React.FC<{ p: ReelProps }> = ({ p }) => {
   return (
     <AbsoluteFill>
       <div style={{ position: 'absolute', top: 0, left: 0, height: 7 + 4 * b, width: `${(100 * f) / T}%`, background: C.ink }} />
-      <div style={{ position: 'absolute', top: 96, left: 80, fontFamily: SERIF, fontStyle: 'italic', fontSize: 54, lineHeight: 1, color: C.ink, opacity: 0.88 * a, letterSpacing: '-0.02em' }}>SV</div>
+      <div style={{ position: 'absolute', top: 96, left: 80, fontFamily: SERIF, fontStyle: 'italic', fontSize: 54, lineHeight: 1, color: C.ink, opacity: 0.88 * a, letterSpacing: '-0.02em' }}>{p.brand.mono || 'SV'}</div>
     </AbsoluteFill>
   );
 };

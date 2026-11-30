@@ -1,0 +1,166 @@
+[
+ {
+  "id": "sample-crumb-kettle-01",
+  "pillar": "niche",
+  "visual": "type",
+  "hook": {
+   "say": "Do you crave sourdough baked before sunrise each day?",
+   "show": "Fresh sourdough *every*",
+   "scene": "kinetic"
+  },
+  "lines": [
+   {
+    "say": "Try our three loaf styles, baked before sunrise, and order ahead for pick up.",
+    "show": "Fresh sourdough *every*",
+    "scene": "photo",
+    "photo": "production/clients/sample-crumb-kettle/assets/sourdough.jpg"
+   },
+   {
+    "say": "That means baked before sunrise, three loaf styles and order ahead for pick up.",
+    "show": "Baked before sunrise, Three loaf styles and Order ahead for pick up",
+    "scene": "checklist",
+    "head": "What *you get*"
+   },
+   {
+    "say": "Come and taste it for yourself.",
+    "show": "Come and taste it *for*",
+    "scene": "kinetic"
+   }
+  ],
+  "cta": {
+   "say": "Send us a message with the word MENU on Instagram to get started.",
+   "show": "Message us today",
+   "scene": "cta"
+  },
+  "caption": "Fresh sourdough every morning. Crumb and Kettle Bakery brings you fresh sourdough every morning. Baked before sunrise, Three loaf styles, Order ahead for pick up. Voice and visuals made with AI tools. (SAMPLE reel for a fictional business.)",
+  "hashtags": [
+   "#sample",
+   "#fictionalbusiness",
+   "#stoepreels"
+  ],
+  "copy_source": "free pool (ace-tools/cheap), review before delivery"
+ },
+ {
+  "id": "sample-crumb-kettle-02",
+  "pillar": "niche",
+  "visual": "type",
+  "hook": {
+   "say": "Craving buttery croissants or filled doughnuts?",
+   "show": "Pastries made by *hand*",
+   "scene": "kinetic"
+  },
+  "lines": [
+   {
+    "say": "Try our buttery croissants or filled doughnuts, each week a new flavor.",
+    "show": "Pastries made by *hand*",
+    "scene": "photo",
+    "photo": "production/clients/sample-crumb-kettle/assets/pastries.jpg"
+   },
+   {
+    "say": "That means buttery croissants, filled doughnuts and new flavour each week.",
+    "show": "Buttery croissants, Filled doughnuts and New flavour each week",
+    "scene": "checklist",
+    "head": "What *you get*"
+   },
+   {
+    "say": "Come and taste it for yourself.",
+    "show": "Come and taste it *for*",
+    "scene": "kinetic"
+   }
+  ],
+  "cta": {
+   "say": "Send us a message with the word MENU on Instagram to get started.",
+   "show": "Message us today",
+   "scene": "cta"
+  },
+  "caption": "Pastries made by hand. Crumb and Kettle Bakery brings you pastries made by hand. Buttery croissants, Filled doughnuts, New flavour each week. Voice and visuals made with AI tools. (SAMPLE reel for a fictional business.)",
+  "hashtags": [
+   "#sample",
+   "#fictionalbusiness",
+   "#stoepreels"
+  ],
+  "copy_source": "free pool (ace-tools/cheap), review before delivery"
+ },
+ {
+  "id": "sample-crumb-kettle-03",
+  "pillar": "niche",
+  "visual": "type",
+  "hook": {
+   "say": "Looking for a quiet corner with fresh filter coffee?",
+   "show": "Coffee and a quiet *corner*",
+   "scene": "kinetic"
+  },
+  "lines": [
+   {
+    "say": "Enjoy filter coffee on tap, free WiFi, and twelve comfortable seats.",
+    "show": "Coffee and a quiet *corner*",
+    "scene": "photo",
+    "photo": "production/clients/sample-crumb-kettle/assets/kettle.jpg"
+   },
+   {
+    "say": "That means filter coffee on tap, free Wi-Fi and seats for twelve.",
+    "show": "Filter coffee on tap, Free Wi-Fi and Seats for twelve",
+    "scene": "checklist",
+    "head": "What *you get*"
+   },
+   {
+    "say": "Stay as long as you like.",
+    "show": "Stay as long as you *like*",
+    "scene": "kinetic"
+   }
+  ],
+  "cta": {
+   "say": "Send us a message with the word MENU on Instagram to get started.",
+   "show": "Message us today",
+   "scene": "cta"
+  },
+  "caption": "Coffee and a quiet corner. Crumb and Kettle Bakery brings you coffee and a quiet corner. Filter coffee on tap, Free Wi-Fi, Seats for twelve. Voice and visuals made with AI tools. (SAMPLE reel for a fictional business.)",
+  "hashtags": [
+   "#sample",
+   "#fictionalbusiness",
+   "#stoepreels"
+  ],
+  "copy_source": "free pool (ace-tools/cheap), review before delivery"
+ },
+ {
+  "id": "sample-crumb-kettle-04",
+  "pillar": "niche",
+  "visual": "type",
+  "hook": {
+   "say": "Looking for the perfect cake for any celebration?",
+   "show": "Cakes for every *occasion*",
+   "scene": "kinetic"
+  },
+  "lines": [
+   {
+    "say": "We make birthday cakes to order, need a week's notice, and note any allergies.",
+    "show": "Cakes for every *occasion*",
+    "scene": "photo",
+    "photo": "production/clients/sample-crumb-kettle/assets/sourdough.jpg"
+   },
+   {
+    "say": "That means birthday cakes made to order, order a week ahead and ask about allergies.",
+    "show": "Birthday cakes made to, Order a week ahead and Ask about allergies",
+    "scene": "checklist",
+    "head": "What *you get*"
+   },
+   {
+    "say": "Tell us the date and we will bake.",
+    "show": "Tell us the date and we *will*",
+    "scene": "kinetic"
+   }
+  ],
+  "cta": {
+   "say": "Send us a message with the word MENU on Instagram to get started.",
+   "show": "Message us today",
+   "scene": "cta"
+  },
+  "caption": "Cakes for every occasion. Crumb and Kettle Bakery brings you cakes for every occasion. Birthday cakes made to order, Order a week ahead, Ask about allergies. Voice and visuals made with AI tools. (SAMPLE reel for a fictional business.)",
+  "hashtags": [
+   "#sample",
+   "#fictionalbusiness",
+   "#stoepreels"
+  ],
+  "copy_source": "free pool (ace-tools/cheap), review before delivery"
+ }
+]

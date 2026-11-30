@@ -11,3 +11,6 @@ picks/_raw/
 assets/clips_old/
 assets/clips/timecut-temp-*/
 client_secret.json
+
+production/clients/*/out/
+tmp/

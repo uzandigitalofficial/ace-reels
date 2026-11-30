@@ -266,9 +266,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--brand", default="stolenvalour"); ap.add_argument("--id"); ap.add_argument("--out", default="out")
     ap.add_argument("--no-voice", action="store_true"); ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--brand-file"); ap.add_argument("--content-file")  # production studio: a client brand/spec outside brands/ and content/
     a = ap.parse_args()
-    brand = json.load(open(ROOT / "brands" / f"{a.brand}.json", encoding="utf-8"))
-    bank = json.load(open(ROOT / "content" / f"{a.brand}.json", encoding="utf-8"))
+    brand = json.load(open(a.brand_file or ROOT / "brands" / f"{a.brand}.json", encoding="utf-8"))
+    bank = json.load(open(a.content_file or ROOT / "content" / f"{a.brand}.json", encoding="utf-8"))
     s, day, slot = pick(bank, a.id)
     rnd = random.Random(f"{s['id']}-{day}-{slot}")
     out = ROOT / a.out; out.mkdir(exist_ok=True)
@@ -293,6 +294,12 @@ def main():
         same = [c for c in pool if c.startswith(lead_site or "")]
         return rnd.choice(same) if same and rnd.random() < 0.7 else rnd.choice(pool)
 
+    (PUB / "photos").mkdir(parents=True, exist_ok=True)
+    for g_ in [s["hook"]] + s["lines"] + [s["cta"]]:
+        if g_.get("photo"):
+            shutil.copy(g_["photo"], PUB / "photos" / os.path.basename(g_["photo"]))
+    if brand.get("logo"):
+        shutil.copy(brand["logo"], PUB / "photos" / os.path.basename(brand["logo"]))
     segs_src = [("hook", s["hook"])] + [("line", x) for x in s["lines"]] + [("cta", s["cta"])]
     picks = S.assign(s)
     scene_of = [g.get("scene") or picks[i] for i, (_, g) in enumerate(segs_src)]
@@ -324,16 +331,18 @@ def main():
         mood = S.mood_of(g["show"] + " " + g["say"], pillar, kind)
         segs.append({"kind": kind, "show": g["show"], "say": g["say"], "start": round(t, 3), "end": round(t + d, 3),
                      "words": align(g["say"], spoken, t, d), "scene": sc, "mood": mood,
-                     "clip": ("clips/" + c) if c else None, "clipFrom": frm, "n": i if kind == "line" else 0})
+                     "clip": ("clips/" + c) if c else None, "clipFrom": frm, "n": i if kind == "line" else 0,
+                     "photo": ("photos/" + os.path.basename(g["photo"])) if g.get("photo") else None, "head": g.get("head")})
         t += d + gap
     total = round(t + TAIL, 3)
     kick = {"pain": "STOP SCROLLING", "value": "READ THIS FIRST", "niche": "OWNERS, WATCH THIS", "teach": "QUICK TIP"}.get(pillar, "STOP SCROLLING")
+    kick = brand.get("kicker") or kick
     wa = "whatsapp" in s["cta"]["say"].lower() and "dm" not in s["cta"]["say"].lower().split()
     props = {"fps": 30, "total": total, "voice": None, "music": None, "sfx": None, "segs": segs, "kicker": kick, "pillar": pillar,
              "niche": niche, "plans": brand.get("plans", []), "captions": bool(a.preview), "palette": brand.get("colors"),
-             "cta": {"channel": "whatsapp" if wa else "dm", "text": "Hi, I'd like a free mock-up" if wa else "SITE"},
+             "cta": {"channel": "whatsapp" if wa else "dm", "text": brand.get("cta_text") or ("Hi, I'd like a free mock-up" if wa else "SITE")},
              "brand": {"name": brand["name"], "url": brand["url"], "contact": brand.get("contact_short", "WhatsApp 065 027 6518"), "accent": brand.get("accent", "#14213D"),
-                       "phone": brand.get("phone", "065 027 6518"), "handle": brand.get("handle", "@stolenvalour.co.za")}}
+                       "phone": brand.get("phone", "065 027 6518"), "handle": brand.get("handle", "@stolenvalour.co.za"), "mono": brand.get("mono", "SV"), "logo": ("photos/" + os.path.basename(brand["logo"])) if brand.get("logo") else None, "sticker": brand.get("sticker", "")}}
     gaps = None
     if voice_on:
         v = np.concatenate(chunks + [np.zeros(int(TAIL * SR), np.float32)]); v = v / (np.max(np.abs(v)) + 1e-9) * 0.92

@@ -1,0 +1,28 @@
+{
+  "sample": true,
+  "business": "SAMPLE: Crumb and Kettle Bakery",
+  "slug": "sample-crumb-kettle",
+  "industry": "bakery",
+  "city": "Johannesburg",
+  "offer": "starter",
+  "note": "FICTIONAL business made up to demonstrate the studio. Not a real client. No real prices, awards or customers.",
+  "colors": { "primary": "#6E3A26", "accent": "#C4622D", "paper": "#F2EBDD", "soft": "#8A5A44" },
+  "logo": "assets/logo.png",
+  "photos": ["assets/sourdough.jpg", "assets/pastries.jpg", "assets/kettle.jpg"],
+  "contact": { "instagram": "@sample.crumbkettle" },
+  "cta_word": "MENU",
+  "cta_show": "Message us today",
+  "tagline": "Come and taste it for yourself",
+  "hashtags": ["#sample", "#fictionalbusiness", "#stoepreels"],
+  "rights": { "client_owns_or_licenses_photos": true, "client_confirms_facts": true },
+  "topics": [
+    { "title": "Fresh sourdough every morning", "photo": "assets/sourdough.jpg",
+      "points": ["Baked before sunrise", "Three loaf styles", "Order ahead for pick up"] },
+    { "title": "Pastries made by hand", "photo": "assets/pastries.jpg",
+      "points": ["Buttery croissants", "Filled doughnuts", "New flavour each week"] },
+    { "title": "Coffee and a quiet corner", "closing": "Stay as long as you like", "photo": "assets/kettle.jpg",
+      "points": ["Filter coffee on tap", "Free Wi-Fi", "Seats for twelve"] },
+    { "title": "Cakes for every occasion", "closing": "Tell us the date and we will bake",
+      "points": ["Birthday cakes made to order", "Order a week ahead", "Ask about allergies"] }
+  ]
+}

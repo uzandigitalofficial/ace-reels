@@ -1,0 +1,33 @@
+{
+ "name": "SAMPLE: Crumb and Kettle Bakery",
+ "url": "",
+ "contact": "@sample.crumbkettle",
+ "contact_short": "@sample.crumbkettle",
+ "accent": "#C4622D",
+ "phone": "",
+ "handle": "@sample.crumbkettle",
+ "mono": "CA",
+ "kicker": "SAMPLE REEL",
+ "cta_text": "MENU",
+ "sticker": "SAMPLE",
+ "colors": {
+  "paper": "#F2EBDD",
+  "ink": "#6E3A26",
+  "acc": "#C4622D",
+  "soft": "#8A5A44",
+  "card": "#FFFFFF",
+  "cream": "#FBF7EE",
+  "acc2": "#8A5A44"
+ },
+ "tts": {
+  "engine": "kokoro",
+  "voice": "af_heart",
+  "lang": "a",
+  "speed": 1.0
+ },
+ "music": [
+  "assets/music/lightless-dawn.mp3"
+ ],
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "logo": "production/clients/sample-crumb-kettle/assets/logo.png"
+}

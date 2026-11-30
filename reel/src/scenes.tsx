@@ -10,7 +10,7 @@ const text = (c: Ctx) => `${c.s.show} ${c.s.say}`.toLowerCase();
 const typed = (f: number, str: string, delay: number, speed = 1.3) => str.slice(0, Math.max(0, Math.floor((f - delay) / speed)));
 
 /** Headline block used by most scenes: the beat headline on top. No section labels, no numbering. */
-const Top: React.FC<{ c: Ctx; size?: number }> = ({ c, size }) => <Head show={c.s.show} top={236} size={size} delay={3} />;
+const Top: React.FC<{ c: Ctx; size?: number }> = ({ c, size }) => <Head show={c.s.head || c.s.show} top={236} size={size} delay={3} />;
 
 // ---------------------------------------------------------------- kinetic type statement
 export const Kinetic: React.FC<{ c: Ctx }> = ({ c }) => {
@@ -525,6 +525,28 @@ const MiniSite: React.FC<{ n: string }> = ({ n }) => (
   </div>
 );
 
+
+// ---------------------------------------------------------------- client photo in a pinned polaroid (production studio)
+export const Photo: React.FC<{ c: Ctx }> = ({ c }) => {
+  const f = useCurrentFrame();
+  const src = c.s.photo ? staticFile(c.s.photo) : null;
+  return (
+    <AbsoluteFill>
+      <Top c={c} />
+      <Obj x={70} y={600} w={940} h={760} rot={0.5} delay={2} radius={22} dots={false} style={{ background: C.kraft, ...halftone(0.07, 12), border: `14px solid ${C.cream}`, boxShadow: 'inset 0 0 40px rgba(20,33,61,.12), 0 20px 50px rgba(20,33,61,.2)' }} />
+      <Obj x={170} y={640} w={620} h={680} rot={-3} delay={10} radius={4} style={{ background: '#FDFCF8', padding: '22px 22px 0' }}>
+        <div style={{ width: '100%', height: 540, background: C.ink, overflow: 'hidden', position: 'relative' }}>
+          {src ? <Img src={src} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.04 + f * 0.0009})` }} /> : null}
+          <div style={{ position: 'absolute', inset: 0, background: `linear-gradient(${120 + 10 * Math.sin(f / 30)}deg, rgba(255,255,255,.16), transparent 40%)` }} />
+        </div>
+        <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 40, color: C.ink, textAlign: 'center', marginTop: 20 }}>{c.p.brand.name}</div>
+      </Obj>
+      <Pin x={470} y={662} delay={22} />
+      <Tape x={760} y={700} w={140} rot={8} delay={26} />
+    </AbsoluteFill>
+  );
+};
+
 // ---------------------------------------------------------------- CTA card
 export const Cta: React.FC<{ c: Ctx }> = ({ c }) => {
   const f = useCurrentFrame();
@@ -540,7 +562,7 @@ export const Cta: React.FC<{ c: Ctx }> = ({ c }) => {
     <AbsoluteFill>
             <Head show={c.s.show} top={252} underline />
       <Obj x={90} y={560} w={190} h={190} rot={-5} delay={8} radius={46} style={{ background: C.ink, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 104, color: C.cream, lineHeight: 1 }}>SV</div>
+        <div style={{ fontFamily: SERIF, fontStyle: 'italic', fontSize: 104, color: C.cream, lineHeight: 1 }}>{c.p.brand.logo ? <Img src={staticFile(c.p.brand.logo)} style={{ width: 150, height: 150, objectFit: 'contain' }} /> : (c.p.brand.mono || 'SV')}</div>
       </Obj>
       <Fade delay={14}><div style={{ position: 'absolute', left: 320, top: 600 }}>
         <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 58, letterSpacing: '-0.04em', color: C.ink }}>{c.p.brand.name}</div>
@@ -548,7 +570,7 @@ export const Cta: React.FC<{ c: Ctx }> = ({ c }) => {
       </div></Fade>
       <Obj x={90} y={810} w={900} h={380} rot={1.2} delay={16} radius={40} beat style={{ background: C.card, padding: 34 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 18, paddingBottom: 24, borderBottom: `2px solid ${C.faint}` }}>
-          <div style={{ width: 64, height: 64, borderRadius: 64, background: C.ink, color: C.cream, fontFamily: SERIF, fontStyle: 'italic', fontSize: 34, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>SV</div>
+          <div style={{ width: 64, height: 64, borderRadius: 64, background: C.ink, color: C.cream, fontFamily: SERIF, fontStyle: 'italic', fontSize: 34, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{c.p.brand.mono || 'SV'}</div>
           <div><div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 30, color: C.ink }}>{wa ? c.p.brand.name : c.p.brand.handle || '@stolenvalour.co.za'}</div>
             <div style={{ fontFamily: SANS, fontSize: 22, color: C.muted }}>{wa ? phone : 'Message'}</div></div>
         </div>
@@ -560,7 +582,7 @@ export const Cta: React.FC<{ c: Ctx }> = ({ c }) => {
         </div>
       </Obj>
       <Obj x={680} y={1100} w={300} h={140} rot={-6} delay={sentAt + 6} radius={4} beat style={{ background: C.sticky, padding: '22px 26px' }}>
-        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 38, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.ink }}>Free, no<br />obligation</div>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 38, lineHeight: 1.02, letterSpacing: '-0.03em', color: C.ink }}>{c.p.brand.sticker ? c.p.brand.sticker : <>Free, no<br />obligation</>}</div>
       </Obj>
       <Fade delay={sentAt + 2}><div style={{ position: 'absolute', left: 90, top: 1240, fontFamily: SANS, fontWeight: 900, fontSize: wa ? 84 : 110, letterSpacing: '-0.045em', color: C.ink, lineHeight: 1 }}>
         {wa ? <>WhatsApp<br /><span style={{ fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', color: C.acc, fontSize: 96 }}>{phone}</span></> : <>DM us <span style={{ fontFamily: SERIF, fontWeight: 400, fontStyle: 'italic', color: C.acc, fontSize: 130 }}>{msg}</span></>}
@@ -571,7 +593,7 @@ export const Cta: React.FC<{ c: Ctx }> = ({ c }) => {
 
 export const SCENES: Record<string, React.FC<{ c: Ctx }>> = {
   kinetic: Kinetic, casefile: CaseFile, checklist: Checklist, google: Google, whatsapp: WhatsApp, sitebuild: SiteBuild,
-  beforeafter: BeforeAfter, price: Price, timeline: Timeline, icons: Icons, footage: Footage, cta: Cta,
+  beforeafter: BeforeAfter, price: Price, timeline: Timeline, icons: Icons, footage: Footage, photo: Photo, cta: Cta,
 };
 
 export const PaperBg: React.FC = () => {
