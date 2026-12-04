@@ -1,0 +1,40 @@
+{
+ "id": "sv-030",
+ "brand": "stolenvalour",
+ "file": "20261204-2326-sv-030.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261204-2326-sv-030.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261204-2326-sv-030.jpg",
+ "caption": "A car owner who finds your prices and hours quickly can call you without searching again. A simple site with your services and a WhatsApp button makes that easy. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#mechanicsa #carservicesa #autorepairsa #workshopsa #smallbusinesssa #southafricanbusiness #websitedesignsa #stolenvalour #joburgmechanic",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 25.515,
+ "made": "20261204-2326",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.31,
+ "beat_cuts": 0.5,
+ "music_from": 26.122,
+ "qa": {
+  "file": "20261204-2326-sv-030.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 89,
+  "soft": {
+   "wpm": 18.6,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 10.0
+  },
+  "seconds": 25.58,
+  "mbps": 3.76,
+  "wpm": 166,
+  "longest_silence": 0.31,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 50,
+  "cuts": 4,
+  "notes": []
+ }
+}
