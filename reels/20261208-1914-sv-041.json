@@ -1,0 +1,42 @@
+{
+ "id": "sv-041",
+ "brand": "stolenvalour",
+ "file": "20261208-1914-sv-041.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261208-1914-sv-041.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261208-1914-sv-041.jpg",
+ "caption": "Owners want their time on customers, not on website admin. Our monthly plan takes the site work off your plate. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #smallbusinessowner #websitedesignsa #southafricanbusiness #localbusinesssa #entrepreneursa #stolenvalour #websitedesign #monthlyplan",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 26.163,
+ "made": "20261208-1914",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.308,
+ "beat_cuts": 1.0,
+ "music_from": 129.614,
+ "qa": {
+  "file": "20261208-1914-sv-041.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 97,
+  "soft": {
+   "wpm": 17.9,
+   "scenes": 20.0,
+   "motion": 19.2,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 26.22,
+  "mbps": 3.76,
+  "wpm": 166,
+  "longest_silence": 0.308,
+  "off_palette_pct": 0.0,
+  "still_seconds": [
+   23
+  ],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

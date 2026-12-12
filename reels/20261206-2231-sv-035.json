@@ -1,0 +1,40 @@
+{
+ "id": "sv-035",
+ "brand": "stolenvalour",
+ "file": "20261206-2231-sv-035.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261206-2231-sv-035.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261206-2231-sv-035.jpg",
+ "caption": "A website is part of how customers judge you, so it should keep up. A monthly plan means hosting, changes and a monthly report are handled for you. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #monthlyplan #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 25.656,
+ "made": "20261206-2231",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.308,
+ "beat_cuts": 0.75,
+ "music_from": 81.665,
+ "qa": {
+  "file": "20261206-2231-sv-035.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 25.73,
+  "mbps": 3.92,
+  "wpm": 154,
+  "longest_silence": 0.308,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

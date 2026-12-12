@@ -1,0 +1,40 @@
+{
+ "id": "sv-032",
+ "brand": "stolenvalour",
+ "file": "20261205-2229-sv-032.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261205-2229-sv-032.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261205-2229-sv-032.jpg",
+ "caption": "Making it easy to reach you is one of the simplest things a website can do. Our studio sites include WhatsApp and call buttons. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #whatsappbusiness #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 23.306,
+ "made": "20261205-2229",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.328,
+ "beat_cuts": 1.0,
+ "music_from": 27.934,
+ "qa": {
+  "file": "20261205-2229-sv-032.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 96,
+  "soft": {
+   "wpm": 16.3,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 23.38,
+  "mbps": 3.74,
+  "wpm": 167,
+  "longest_silence": 0.328,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}
