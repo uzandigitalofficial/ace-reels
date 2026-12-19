@@ -1,0 +1,40 @@
+{
+ "id": "sv-074",
+ "brand": "stolenvalour",
+ "file": "20261219-1603-sv-074.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261219-1603-sv-074.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261219-1603-sv-074.jpg",
+ "caption": "Your domain, hosting and WhatsApp and call buttons come with the studio plan at R2,000 a month. There is no setup fee to start. WhatsApp 065 027 6518 for a free mock-up, no obligation.\n\n#smallbusinesssa #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #monthlyplan #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 21.096,
+ "made": "20261219-1603",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.371,
+ "beat_cuts": 1.0,
+ "music_from": 139.529,
+ "qa": {
+  "file": "20261219-1603-sv-074.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 14.7,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 21.16,
+  "mbps": 3.66,
+  "wpm": 168,
+  "longest_silence": 0.371,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

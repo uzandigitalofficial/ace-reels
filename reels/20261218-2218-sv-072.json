@@ -1,0 +1,40 @@
+{
+ "id": "sv-072",
+ "brand": "stolenvalour",
+ "file": "20261218-2218-sv-072.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261218-2218-sv-072.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261218-2218-sv-072.jpg",
+ "caption": "Pet owners want a clear list of services and an easy way to book. A site with your hours, suburbs and a WhatsApp button covers both. WhatsApp 065 027 6518 for a free mock-up, no obligation.\n\n#petgroomersa #dogsa #dogsofinstagramsa #petcaresa #smallbusinesssa #southafricanbusiness #websitedesignsa #stolenvalour #joburgpets",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 24.984,
+ "made": "20261218-2218",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.316,
+ "beat_cuts": 0.75,
+ "music_from": 117.748,
+ "qa": {
+  "file": "20261218-2218-sv-072.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 25.05,
+  "mbps": 3.75,
+  "wpm": 161,
+  "longest_silence": 0.316,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

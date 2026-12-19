@@ -1,0 +1,40 @@
+{
+ "id": "sv-052",
+ "brand": "stolenvalour",
+ "file": "20261212-2056-sv-052.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261212-2056-sv-052.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261212-2056-sv-052.jpg",
+ "caption": "A website that has not changed in years tells visitors the business has moved on without it. A monthly plan keeps the content current. WhatsApp 065 027 6518 for a free mock-up, no obligation.\n\n#smallbusinesssa #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #websiteupdates #stolenvalour #websitedesign #monthlyplan",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 21.864,
+ "made": "20261212-2056",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.325,
+ "beat_cuts": 0.5,
+ "music_from": 79.737,
+ "qa": {
+  "file": "20261212-2056-sv-052.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 88,
+  "soft": {
+   "wpm": 17.7,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 10.0
+  },
+  "seconds": 21.91,
+  "mbps": 3.53,
+  "wpm": 166,
+  "longest_silence": 0.325,
+  "off_palette_pct": 0.027,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 50,
+  "cuts": 4,
+  "notes": []
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "sv-065",
+ "brand": "stolenvalour",
+ "file": "20261216-2313-sv-065.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261216-2313-sv-065.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261216-2313-sv-065.jpg",
+ "caption": "Small fixes should be quick and simple, without waiting for a new project. The studio plan includes up to 5 changes a month, and it is R2,000 a month. WhatsApp 065 027 6518 for a free mock-up, no obligation.\n\n#smallbusinesssa #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #monthlyplan #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 23.088,
+ "made": "20261216-2313",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.372,
+ "beat_cuts": 1.0,
+ "music_from": 103.097,
+ "qa": {
+  "file": "20261216-2313-sv-065.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 100,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 23.15,
+  "mbps": 3.62,
+  "wpm": 163,
+  "longest_silence": 0.372,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

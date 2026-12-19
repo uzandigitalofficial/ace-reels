@@ -1,0 +1,43 @@
+{
+ "id": "sv-058",
+ "brand": "stolenvalour",
+ "file": "20261214-2302-sv-058.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261214-2302-sv-058.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261214-2302-sv-058.jpg",
+ "caption": "A phone number hidden in a feed can cost you calls. Put your call and WhatsApp buttons where people look first. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #southafricanbusiness #websitedesignsa #localbusinesssa #smallbusinessowner #whatsappbusiness #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 23.344,
+ "made": "20261214-2302",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.559,
+ "beat_cuts": 0.75,
+ "music_from": 109.366,
+ "qa": {
+  "file": "20261214-2302-sv-058.mp4",
+  "pass": false,
+  "hard": [
+   "silence 0.56 s at 7.36 s"
+  ],
+  "score": 75,
+  "soft": {
+   "wpm": 0,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 23.42,
+  "mbps": 3.77,
+  "wpm": 185,
+  "longest_silence": 0.559,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ },
+ "qa_fail": true
+}

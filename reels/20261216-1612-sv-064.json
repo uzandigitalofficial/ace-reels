@@ -1,0 +1,40 @@
+{
+ "id": "sv-064",
+ "brand": "stolenvalour",
+ "file": "20261216-1612-sv-064.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261216-1612-sv-064.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261216-1612-sv-064.jpg",
+ "caption": "Good work deserves a website that shows it. A clean site gives your business the look it has earned on the ground. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #smallbusinessowner #websitedesignsa #southafricanbusiness #localbusinesssa #brandingsa #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 23.525,
+ "made": "20261216-1612",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.34,
+ "beat_cuts": 1.0,
+ "music_from": 150.953,
+ "qa": {
+  "file": "20261216-1612-sv-064.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 91,
+  "soft": {
+   "wpm": 10.9,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 23.59,
+  "mbps": 3.84,
+  "wpm": 170,
+  "longest_silence": 0.34,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}
