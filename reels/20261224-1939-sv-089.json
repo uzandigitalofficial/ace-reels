@@ -1,0 +1,40 @@
+{
+ "id": "sv-089",
+ "brand": "stolenvalour",
+ "file": "20261224-1939-sv-089.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261224-1939-sv-089.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261224-1939-sv-089.jpg",
+ "caption": "Starting is simple: send us a message with your business and your services. We return a free homepage mock-up, and you decide what happens next. WhatsApp 065 027 6518 today.\n\n#smallbusinesssa #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #whatsappbusiness #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 23.772,
+ "made": "20261224-1939",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.341,
+ "beat_cuts": 1.0,
+ "music_from": 150.953,
+ "qa": {
+  "file": "20261224-1939-sv-089.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 100,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 23.85,
+  "mbps": 3.77,
+  "wpm": 158,
+  "longest_silence": 0.341,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "sv-086",
+ "brand": "stolenvalour",
+ "file": "20261223-1945-sv-086.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261223-1945-sv-086.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261223-1945-sv-086.jpg",
+ "caption": "Monthly plans spread the cost, with no setup fee to start. Studio is R2,000 a month and showroom is R5,000 a month, both with hosting included. WhatsApp 065 027 6518 for a free mock-up, no obligation.\n\n#smallbusinesssa #monthlyplan #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 22.677,
+ "made": "20261223-1945",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.311,
+ "beat_cuts": 1.0,
+ "music_from": 199.854,
+ "qa": {
+  "file": "20261223-1945-sv-086.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 99,
+  "soft": {
+   "wpm": 19.3,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 22.76,
+  "mbps": 3.72,
+  "wpm": 165,
+  "longest_silence": 0.311,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

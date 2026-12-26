@@ -1,0 +1,40 @@
+{
+ "id": "sv-083",
+ "brand": "stolenvalour",
+ "file": "20261222-2001-sv-083.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261222-2001-sv-083.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261222-2001-sv-083.jpg",
+ "caption": "Keeping a website online should be simple, not a second job. Our studio plan handles the domain and hosting, with up to 5 changes a month. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #websitehosting #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 22.47,
+ "made": "20261222-2001",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.319,
+ "beat_cuts": 0.75,
+ "music_from": 109.366,
+ "qa": {
+  "file": "20261222-2001-sv-083.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 75,
+  "soft": {
+   "wpm": 0,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 22.55,
+  "mbps": 3.83,
+  "wpm": 191,
+  "longest_silence": 0.319,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

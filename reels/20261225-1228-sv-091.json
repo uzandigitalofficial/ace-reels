@@ -1,0 +1,40 @@
+{
+ "id": "sv-091",
+ "brand": "stolenvalour",
+ "file": "20261225-1228-sv-091.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261225-1228-sv-091.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261225-1228-sv-091.jpg",
+ "caption": "If your number is plain text, people on phones have to copy it, switch apps and paste it. A call button at the top of every page turns interest into a conversation in one tap. DM us the word SITE on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #mobilefirst",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 19.039,
+ "made": "20261225-1228",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.33,
+ "beat_cuts": 0.75,
+ "music_from": 184.297,
+ "qa": {
+  "file": "20261225-1228-sv-091.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 75,
+  "soft": {
+   "wpm": 0,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 19.8,
+   "beats": 15.0
+  },
+  "seconds": 19.11,
+  "mbps": 3.56,
+  "wpm": 177,
+  "longest_silence": 0.33,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 1,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

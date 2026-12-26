@@ -1,0 +1,40 @@
+{
+ "id": "sv-077",
+ "brand": "stolenvalour",
+ "file": "20261220-1619-sv-077.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261220-1619-sv-077.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261220-1619-sv-077.jpg",
+ "caption": "A homepage should answer the first three questions a visitor has. Ours put your services, prices and buttons first, with your name and hours beside them. DM us on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesssa #websitedesignsa #southafricanbusiness #localbusinesssa #smallbusinessowner #homepage #stolenvalour #websitedesign #joburgbusiness",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 22.69,
+ "made": "20261220-1619",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.299,
+ "beat_cuts": 0.75,
+ "music_from": 109.366,
+ "qa": {
+  "file": "20261220-1619-sv-077.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 22.76,
+  "mbps": 3.47,
+  "wpm": 159,
+  "longest_silence": 0.299,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

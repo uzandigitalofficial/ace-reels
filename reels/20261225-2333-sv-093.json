@@ -1,0 +1,40 @@
+{
+ "id": "sv-093",
+ "brand": "stolenvalour",
+ "file": "20261225-2333-sv-093.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261225-2333-sv-093.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261225-2333-sv-093.jpg",
+ "caption": "You do not have to list every price, but a clear starting price saves you hours of repeat questions. People who message you after seeing it are far more ready to book. DM us the word SITE on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #pricing",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 19.019,
+ "made": "20261225-2333",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.335,
+ "beat_cuts": 0.75,
+ "music_from": 87.423,
+ "qa": {
+  "file": "20261225-2333-sv-093.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 75,
+  "soft": {
+   "wpm": 0,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 19.09,
+  "mbps": 3.58,
+  "wpm": 180,
+  "longest_silence": 0.335,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}
