@@ -1,0 +1,40 @@
+{
+ "id": "sv-115",
+ "brand": "stolenvalour",
+ "file": "20270102-1230-sv-115.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20270102-1230-sv-115.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20270102-1230-sv-115.jpg",
+ "caption": "Customers accept rules they know about upfront. Show your deposit and cancellation policy clearly before anyone books, and you avoid awkward conversations later. DM us the word SITE on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #bookingpolicy",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 18.12,
+ "made": "20270102-1230",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.317,
+ "beat_cuts": 1.0,
+ "music_from": 95.039,
+ "qa": {
+  "file": "20270102-1230-sv-115.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 100,
+  "soft": {
+   "wpm": 19.7,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 18.18,
+  "mbps": 3.67,
+  "wpm": 165,
+  "longest_silence": 0.317,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "sv-096",
+ "brand": "stolenvalour",
+ "file": "20261226-2208-sv-096.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261226-2208-sv-096.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261226-2208-sv-096.jpg",
+ "caption": "If your homepage never mentions your suburb or service area, customers have to guess if you are nearby. Say it clearly, and add a map with directions. WhatsApp 065 027 6518 for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #localseo",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 21.008,
+ "made": "20261226-2208",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.337,
+ "beat_cuts": 0.75,
+ "music_from": 31.881,
+ "qa": {
+  "file": "20261226-2208-sv-096.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 21.08,
+  "mbps": 3.6,
+  "wpm": 159,
+  "longest_silence": 0.337,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

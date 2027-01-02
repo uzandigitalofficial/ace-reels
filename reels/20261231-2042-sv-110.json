@@ -1,0 +1,40 @@
+{
+ "id": "sv-110",
+ "brand": "stolenvalour",
+ "file": "20261231-2042-sv-110.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261231-2042-sv-110.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261231-2042-sv-110.jpg",
+ "caption": "Large photos make pages slow, especially on mobile data. Resize and compress images before uploading, and your site will feel quicker without losing quality. WhatsApp 065 027 6518 for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #websitespeed",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 18.78,
+ "made": "20261231-2042",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.321,
+ "beat_cuts": 1.0,
+ "music_from": 6.246,
+ "qa": {
+  "file": "20261231-2042-sv-110.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 100,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 18.86,
+  "mbps": 3.6,
+  "wpm": 162,
+  "longest_silence": 0.321,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

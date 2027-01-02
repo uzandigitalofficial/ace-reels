@@ -1,0 +1,40 @@
+{
+ "id": "sv-103",
+ "brand": "stolenvalour",
+ "file": "20261229-1347-sv-103.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261229-1347-sv-103.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261229-1347-sv-103.jpg",
+ "caption": "Arranging bookings by chat eats time on both sides. A simple booking page shows open slots so customers choose one themselves, and you get the details in one place. DM us the word SITE on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #onlinebooking",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 19.714,
+ "made": "20261229-1347",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.311,
+ "beat_cuts": 1.0,
+ "music_from": 95.039,
+ "qa": {
+  "file": "20261229-1347-sv-103.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 14.6,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 19.78,
+  "mbps": 3.76,
+  "wpm": 168,
+  "longest_silence": 0.311,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "id": "sv-099",
+ "brand": "stolenvalour",
+ "file": "20261227-2233-sv-099.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261227-2233-sv-099.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261227-2233-sv-099.jpg",
+ "caption": "When a page asks visitors to do five things, they often do nothing. Decide the one action you want most and make that button clear and repeated. DM us the word SITE on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #conversion",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 17.88,
+ "made": "20261227-2233",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.347,
+ "beat_cuts": 0.75,
+ "music_from": 96.99,
+ "qa": {
+  "file": "20261227-2233-sv-099.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 95,
+  "soft": {
+   "wpm": 20,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 15.0
+  },
+  "seconds": 17.96,
+  "mbps": 3.51,
+  "wpm": 160,
+  "longest_silence": 0.347,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 75,
+  "cuts": 4,
+  "notes": []
+ }
+}

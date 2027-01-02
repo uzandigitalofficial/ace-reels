@@ -1,0 +1,40 @@
+{
+ "id": "sv-107",
+ "brand": "stolenvalour",
+ "file": "20261230-2024-sv-107.mp4",
+ "video_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261230-2024-sv-107.mp4",
+ "cover_url": "https://uzandigitalofficial.github.io/ace-reels/reels/20261230-2024-sv-107.jpg",
+ "caption": "Your domain is your address online. Check who it is registered to, and make sure it is in your own or your business's name so you never lose it. DM us the word SITE on Instagram for a free homepage mock-up, no obligation.\n\n#smallbusinesstips #smallbusinesssa #southafricanbusiness #websitetips #localbusinesssa #smallbusinessowner #entrepreneursa #stolenvalour #domainname",
+ "v": 2,
+ "engine": 6.1,
+ "test": false,
+ "seconds": 19.13,
+ "made": "20261230-2024",
+ "music_credit": "Music: \"Lightless Dawn\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+ "voice_longest_silence": 0.309,
+ "beat_cuts": 1.0,
+ "music_from": 194.096,
+ "qa": {
+  "file": "20261230-2024-sv-107.mp4",
+  "pass": true,
+  "hard": [],
+  "score": 80,
+  "soft": {
+   "wpm": 0,
+   "scenes": 20.0,
+   "motion": 20.0,
+   "margins": 20.0,
+   "beats": 20.0
+  },
+  "seconds": 19.18,
+  "mbps": 3.88,
+  "wpm": 179,
+  "longest_silence": 0.309,
+  "off_palette_pct": 0.0,
+  "still_seconds": [],
+  "margin_frames": 0,
+  "beat_pct": 100,
+  "cuts": 4,
+  "notes": []
+ }
+}
